@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mubshar Husnain — Cloud & Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="grain"></div>
+
+  <nav class="topbar">
+    <span class="logo">MH<span class="dot">.</span></span>
+    <div class="nav-links">
+      <a href="#work">work</a>
+      <a href="#about">about</a>
+      <a href="#contact">contact</a>
+    </div>
+    <span class="nav-status"><span class="pulse"></span> available for work</span>
+  </nav>
+
+  <header class="hero">
+    <p class="eyebrow">// portfolio · deployed on aws s3</p>
+    <h1>Mubshar Husnain</h1>
+    <p class="role">Cloud &amp; Web Developer — building things that live on the internet, not on a hard drive.</p>
+    <div class="hero-meta">
+      <div class="meta-item">
+        <span class="meta-label">based in</span>
+        <span class="meta-value">Lahore, Pakistan</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">stack</span>
+        <span class="meta-value">AWS · HTML/CSS · JS</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">status</span>
+        <span class="meta-value">Cloud Computing Intern @ DecodeLabs</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about" class="about">
+      <span class="section-tag">01 — about</span>
+      <p class="about-text">
+        I'm a developer who got tired of the phrase <em>"it works on my machine"</em> — so I went looking for
+        machines that belong to everyone. These days that means object storage buckets, static hosting endpoints,
+        and the quiet infrastructure that keeps a website online at 3am without anyone touching it.
+        This page itself is the proof: two files, zero servers, live anywhere in the world.
+      </p>
+    </section>
+
+    <section id="work" class="work">
+      <span class="section-tag">02 — work</span>
+      <div class="work-grid">
+
+        <article class="work-card featured">
+          <div class="work-top">
+            <span class="work-index">01</span>
+            <span class="work-status live">live</span>
+          </div>
+          <h3>The Global Launch</h3>
+          <p>A static portfolio deployed straight to an S3 bucket with public static-website hosting enabled — no compute layer, no OS to patch, just an HTTPS endpoint serving HTML at the edge.</p>
+          <div class="work-tags">
+            <span>AWS S3</span>
+            <span>Bucket Policy</span>
+            <span>Static Hosting</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top">
+            <span class="work-index">02</span>
+            <span class="work-status">in progress</span>
+          </div>
+          <h3>Global CDN Layer</h3>
+          <p>Fronting the bucket with CloudFront for edge caching, free TLS via ACM, and a custom domain routed through Route 53.</p>
+          <div class="work-tags">
+            <span>CloudFront</span>
+            <span>Route 53</span>
+            <span>ACM</span>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-top">
+            <span class="work-index">03</span>
+            <span class="work-status">upcoming</span>
+          </div>
+          <h3>Multi-Tier App</h3>
+          <p>Next milestone: moving past static hosting into a full application tier — compute, database, and API, provisioned as code.</p>
+          <div class="work-tags">
+            <span>EC2</span>
+            <span>RDS</span>
+            <span>IAM</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <span class="section-tag">03 — contact</span>
+      <h2>Let's build something that stays up.</h2>
+      <a class="contact-link" href="mailto:you@example.com">you@example.com<span class="arrow">↗</span></a>
+      <div class="socials">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Mubshar Husnain</span>
+    <span class="footer-meta">hosted on aws · uptime: 99.999999999%*</span>
+  </footer>
+
+</body>
+</html>
